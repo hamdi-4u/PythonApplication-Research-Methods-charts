@@ -1,0 +1,17 @@
+Patient ID,Gender,Age (years),Post-Stroke Time (years),Stage of Arm,Consent Signed
+1,Male,55,5.3,Stage 4,Yes
+2,Female,67,9.1,Stage 5,Yes
+3,Male,72,3.8,Stage 3,Yes
+4,Male,61,6.5,Stage 4,Yes
+5,Female,54,12.2,Stage 5,Yes
+6,Male,49,8.7,Stage 3,Yes
+7,Male,81,2,Stage 5,Yes
+8,Female,57,10.4,Stage 4,Yes
+9,Male,60,4.9,Stage 3,Yes
+10,Male,33,16.1,Stage 4,Yes
+11,Female,68,5.9,Stage 5,Yes
+12,Male,45,7.3,Stage 3,Yes
+13,Male,70,3.2,Stage 4,Yes
+14,Female,76,8.6,Stage 5,Yes
+15,Female,59,11.8,Stage 4,Yes
+,,,,,
